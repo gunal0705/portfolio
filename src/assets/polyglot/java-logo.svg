@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="java-steam" x1="64" y1="6" x2="64" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#FF7A18"/>
+    </linearGradient>
+    <linearGradient id="java-cup" x1="26" y1="54" x2="104" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB52E"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="java-saucer" x1="20" y1="96" x2="106" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#168BFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Official Java Steaming Flame Paths -->
+  <path d="M68.5 10C73 20.5 55.5 29 59.5 41.5C61.5 47.5 67 51 67 51C67 51 54.5 46 53 36.5C51.5 27.5 66 20 68.5 10Z" fill="url(#java-steam)"/>
+  <path d="M82.5 19.5C86.5 28 73.5 34.5 76.5 44C78 48.5 81.5 51 81.5 51C81.5 51 71.5 47 70.5 39.5C69.5 32.5 80.5 26.5 82.5 19.5Z" fill="url(#java-steam)" opacity="0.9"/>
+  <!-- Cup Body & Handle -->
+  <path d="M40 58H86C86 73.5 80.5 85.5 73 91.5H51C43.5 85.5 40 73.5 40 58Z" fill="url(#java-cup)"/>
+  <path d="M85.5 61.5H93.5C100.5 61.5 105 66.5 105 73C105 79.5 99.5 84.5 91.5 84.5H83" stroke="url(#java-cup)" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Saucer Ellipses -->
+  <path d="M35 97.5C47 101 80 101 92 97.5C96.5 96.2 98 99.5 93 101.8C79 107.8 47 107.8 33 101.8C28 99.5 30 96.2 35 97.5Z" fill="url(#java-saucer)"/>
+  <path d="M27 108.5C44 114.5 84 114.5 101 108.5C105.5 107 106.5 110.5 101 113C82 120.5 45 120.5 26 113C21 110.5 22.5 107 27 108.5Z" fill="url(#java-saucer)" opacity="0.88"/>
+</svg>

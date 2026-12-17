@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none">
+  <defs>
+    <linearGradient id="pt-top" x1="60" y1="20" x2="300" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E275B"/>
+      <stop offset="50%" stop-color="#143778"/>
+      <stop offset="100%" stop-color="#2A175C"/>
+    </linearGradient>
+    <linearGradient id="pt-left" x1="36" y1="104" x2="180" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07193D"/>
+      <stop offset="100%" stop-color="#0D2D66"/>
+    </linearGradient>
+    <linearGradient id="pt-right" x1="180" y1="206" x2="324" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1148"/>
+      <stop offset="100%" stop-color="#2E166B"/>
+    </linearGradient>
+    <linearGradient id="pt-rim" x1="36" y1="104" x2="324" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#168BFF"/>
+      <stop offset="100%" stop-color="#963CFF"/>
+    </linearGradient>
+    <filter id="pt-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Left & Right Beveled Side Walls -->
+  <path d="M36 106 L180 184 L180 206 L44 132 Q36 126 36 116 Z" fill="url(#pt-left)" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <path d="M324 106 L180 184 L180 206 L316 132 Q324 126 324 116 Z" fill="url(#pt-right)" stroke="#963CFF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <!-- Top Isometric Rounded Diamond -->
+  <path d="M168 24 Q180 18 192 24 L314 91 Q326 98 314 106 L192 174 Q180 180 168 174 L46 106 Q34 98 46 91 Z" fill="url(#pt-top)" stroke="url(#pt-rim)" stroke-width="2.6" filter="url(#pt-glow)"/>
+  <!-- Inner Glass Frame + Circuit Traces -->
+  <path d="M170 38 Q180 33 190 38 L292 94 Q301 99 292 104 L190 160 Q180 165 170 160 L68 104 Q59 99 68 94 Z" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.2"/>
+  <line x1="180" y1="42" x2="180" y2="156" stroke="url(#pt-rim)" stroke-width="2" stroke-opacity="0.85"/>
+  <!-- Specular Glass Sheen -->
+  <path d="M168 28 Q180 22 192 28 L272 72 L120 112 L52 94 Z" fill="#FFFFFF" fill-opacity="0.06"/>
+</svg>

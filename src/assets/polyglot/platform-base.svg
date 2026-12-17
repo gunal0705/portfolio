@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 120" fill="none">
+  <defs>
+    <radialGradient id="pb-fill" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#168BFF" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#00E5FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#05091B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pb-ring" x1="20" y1="60" x2="360" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#168BFF"/>
+      <stop offset="100%" stop-color="#963CFF"/>
+    </linearGradient>
+    <filter id="pb-glow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <ellipse cx="190" cy="60" rx="178" ry="44" fill="url(#pb-fill)"/>
+  <ellipse cx="190" cy="60" rx="170" ry="38" stroke="url(#pb-ring)" stroke-width="2.6" filter="url(#pb-glow)"/>
+  <ellipse cx="190" cy="60" rx="132" ry="28" stroke="#963CFF" stroke-opacity="0.6" stroke-width="1.6"/>
+  <ellipse cx="190" cy="60" rx="92" ry="18" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.2"/>
+</svg>

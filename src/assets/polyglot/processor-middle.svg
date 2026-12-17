@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" fill="none">
+  <defs>
+    <linearGradient id="pl-mid-rim" x1="56" y1="88" x2="304" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#168BFF"/>
+      <stop offset="100%" stop-color="#963CFF"/>
+    </linearGradient>
+    <linearGradient id="pl-mid-fill" x1="60" y1="30" x2="300" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#168BFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#963CFF" stop-opacity="0.38"/>
+    </linearGradient>
+    <filter id="pl-mid-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Illuminated Middle Energy Slab -->
+  <path d="M58 92 L180 158 L180 174 L63 111 Q58 107 58 100 Z" fill="#0B3B75" stroke="#00E5FF" stroke-width="1.4"/>
+  <path d="M302 92 L180 158 L180 174 L297 111 Q302 107 302 100 Z" fill="#2A1468" stroke="#B66CFF" stroke-width="1.4"/>
+  <path d="M168 24 Q180 18 192 24 L295 80 Q305 86 295 92 L192 148 Q180 154 168 148 L65 92 Q55 86 65 80 Z" fill="url(#pl-mid-fill)" stroke="url(#pl-mid-rim)" stroke-width="2.5" filter="url(#pl-mid-glow)"/>
+</svg>
